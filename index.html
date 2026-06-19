@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlashCards · Marketing</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- cabeçalho -->
+    <header class="app-header">
+      <div class="header-content">
+        <div class="logo-area">
+          <i class="fas fa-lightbulb logo-icon"></i>
+          <span class="logo-text">Flash<span>Cards</span></span>
+        </div>
+        <div class="progress-area">
+          <span class="counter" id="cardCounter">1 / 60</span>
+          <div class="progress-bar-wrapper">
+            <div class="progress-fill" id="progressFill" style="width: 1.7%;"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- flashcard -->
+    <main class="flashcard-wrapper">
+      <div class="flashcard" id="flashcard">
+        <div class="card-inner" id="cardInner">
+          <div class="card-face card-front" id="cardFront">
+            <div class="card-label"><i class="fas fa-question-circle"></i> Pergunta</div>
+            <p class="card-text" id="questionText">Carregando...</p>
+            <div class="card-hint">Clique no cartão ou no botão para virar</div>
+          </div>
+          <div class="card-face card-back" id="cardBack">
+            <div class="card-label"><i class="fas fa-check-circle"></i> Resposta</div>
+            <p class="card-text" id="answerText">Carregando...</p>
+            <div class="card-hint">Clique novamente para voltar</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- controles -->
+      <div class="controls">
+        <button class="ctrl-btn prev" id="prevBtn" aria-label="Anterior">
+          <i class="fas fa-chevron-left"></i> <span>Anterior</span>
+        </button>
+        <button class="ctrl-btn flip" id="flipBtn">
+          <i class="fas fa-sync-alt"></i> <span>Virar</span>
+        </button>
+        <button class="ctrl-btn next" id="nextBtn" aria-label="Próximo">
+          <span>Próximo</span> <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <!-- dots -->
+      <div class="dot-navigation" id="dotNav"></div>
+    </main>
+
+    <!-- rodapé -->
+    <footer class="app-footer">
+      <div class="footer-info">
+        <span><i class="fas fa-book-open"></i> Kotler & Armstrong (2007)</span>
+        <span><i class="fas fa-rotate-left"></i> Clique no cartão para virar</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- JavaScript externo -->
+  <script src="script.js"></script>
+</body>
+</html>
